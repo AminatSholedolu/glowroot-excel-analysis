@@ -3,27 +3,22 @@
 
 
 
+   The Executive Summary
+Between April 6 and May 16, 2026, 20 field promoters logged 1,506 activity records across 10 Lagos areas and 15 retail outlets, delivering 6,498 total completed task units (led by 4,681 samples distributed and 821 sales conversions). Overall operational health is steady, with a 75.0% completion rate (1,130 records completed), an average completion time of 26.4 minutes, and an average quality score of 76.9%. However, 14.5% of logged activities (219 records) are overdue and 10.4% (157 records) remain pending, concentrated primarily in a few specific areas and promoters.
 
-Example: "Customer Churn Analysis for Retail Co. (Q1 2025)"
-2. The Executive Summary
-This is the most important section for the people who will be reading your report. It's for the executives or managers who don't have time to read everything. They just need the key takeaways and recommendations.
-How to do it: You can't summarize your findings until you have them. After you've finished your entire analysis, come back to this section and write a brief, compelling paragraph that covers your main findings and recommendations. It should be a concise overview of your entire project.
-3. Business Context
-Every analysis project starts with a why. This section explains the business problem you are trying to solve. Think of yourself as a data consultant.
-How to do it: Ask yourself: Why was this analysis needed? What problem is the business facing? For the NovumMart report, the context is that management needs data-driven insights to optimize their operations. For your project, explain the business need in a few sentences.
-4. Objectives
-The objectives are your roadmap. They are the specific questions your analysis will answer. You must define these before you start your project.
-How to do it: Before you even open your data, write down 3–5 specific, measurable questions. These questions will guide every single step of your analysis.
+ Business Context
+Glowroot Naturals is a consumer-goods brand that runs in-store retail field activations across major supermarkets and malls in Lagos (including Shoprite, SPAR, Justrite, Ebeano, and Grand Square). Between April 6 and May 16, 2026, the company deployed 20 field promoters across 10 Lagos areas and 15 outlets to drive product trial, compliance, and sales through five core activities: Samples Distributed, Product Demos, Outlet Visits, Compliance Checks, and Sales Conversions.
 
+ Objectives
 
-Example: Instead of "Analyze sales," your objective should be "What are the key drivers of our sales?"
 5. Data Overview
-You need to be transparent about the data you are using. This section tells your audience what your data is and where it came from.
-How to do it: Describe your dataset in a few key numbers. How many rows (or transactions)? How many columns? What time period does it cover? Where did the data come from? This shows that you understand the scope and limitations of your data.
-6. Key Findings
+The workbook (Aminat Sholedolu.xlsx) contains 1,506 records and 9 fields (no missing values or exact duplicate rows) across 5 sheets—Dashboard, Raw Data, Pivot Activity, Pivot Efficiency, and Pivot Status—capturing 36 active logging days from April 6 to May 16, 2026. The underlying source table (Glowroot) tracks 6,498 total task units executed by 20 promoters across 10 Lagos areas, 15 retail outlets, and 5 task types.
+
+ Key Findings
 This is the "headlines" section of your report. It's a quick summary of the most important results, presented in an easy-to-read list.
 How to do it: Go through your detailed analysis and pick out the most impactful discoveries. For the NovumMart report, the fact that sales declined in 2022 and that Accessories are the best-selling category are key headlines. List your top findings in bullet points so they are easy to scan.
 7. Data Cleaning and Transformation
+
 This is the "behind-the-scenes" section, but it's where most of the work happens. It shows the rigor and quality of your analysis.
 How to do it: As you clean your data, document every step. Did you remove duplicates? Did you fix a spelling mistake? Did you create a new column? List each action you took to prepare the data. This is your proof of work and is essential for anyone who wants to reproduce your analysis.
 8. Detailed Findings & Analysis
