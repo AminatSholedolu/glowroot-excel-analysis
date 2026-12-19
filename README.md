@@ -42,20 +42,27 @@ To ensure accuracy and prepare the workbook for pivot-table analysis and reporti
 # Detailed Findings & Analysis
 ​Across the 36 active reporting days, the team recorded 6,498 completed task units (averaging 4.31 units per log; median 1, max 29). Overall completion time averaged 26.37 minutes (median 25 mins, range 5–61 mins), and execution quality averaged 76.94% (median 77%, range 40%–100%). With nearly 1 in 7 tasks (14.54%) going overdue, reducing overdue counts represents the clearest lever for improving operational performance.
 
-9. Recommendations
-This is where you show the value of your work. You're not just presenting data; you're providing a solution.
-How to do it: For every significant finding you have, propose a concrete, actionable recommendation.
+Promoter Productivity & Quality
+Top Performers:
+Fatima Sule: 498 tasks completed, 21.39 mins avg, 84% quality, 85.87% completion rate.
+Chuka Obi: 267 tasks completed, 23.56 mins avg, 85% quality, 91.67% completion rate (only 3 overdue).
+Kelvin Eze: 208 tasks completed, 23.94 mins avg, 86% quality (highest in team), 84.31% completion rate (only 2 overdue).
+Promoters Requiring Support:
+Peter Osagie: 332 tasks, 32.95 mins avg, 66% quality, 49.23% completion rate (19 overdue).
+Segun Ogundipe: 359 tasks, 33.06 mins avg, 65% quality, 53.23% completion rate (18 overdue).
+Ngozi Iwu: 195 tasks, 33.33 mins avg, 65% quality, 59.26% completion rate (14 overdue).
 
+# Recommendations
+1. Re-baseline Product Demo Scheduling: Increase standard time allocations for Product Demo assignments from ~25–30 minutes to 40–45 minutes per session to eliminate unrealistic deadlines and cut overdue logs.
+2. Launch Targeted Coaching for Outlier Promoters: Pair Peter Osagie, Segun Ogundipe, and Ngozi Iwu in a 2-week peer-shadowing program with top performers (Fatima Sule, Chuka Obi, and Kelvin Eze) to improve task pacing (targeting under 27 mins) and raise quality scores from ~65% to the team baseline of 77%+.
+3. Conduct Outlet Audits in Ikorodu and Ajah: Investigate foot-traffic, store-access, or supervisor bottlenecks at SPAR Ikorodu and Ebeano Supermarket Ajah. Replicating best practices from Addide Supermarket Yaba (21.82 mins, 84.55% completion) can lift underperforming outlets.
+4. Implement Weekly Overdue Alerts: Introduce a mid-week status check focusing specifically on the Pending (157) and Overdue (219) buckets so supervisors can reassign or assist stalled tasks before campaign close
 
-Example: If a product category is underperforming, recommend a specific marketing campaign. If sales are flat in a certain country, recommend an expansion strategy.
-10. Tools Used
-Be professional and transparent. List all the tools you used to get the job done.
-How to do it: Simply create a list of the software and platforms you used for each stage of your project (e.g., Power Query for cleaning, Power BI for analysis).
-11. Conclusion
-This is your final word. It should tie everything together and reinforce the most important takeaways from your analysis.
-How to do it: Write a short paragraph that summarizes your project’s main findings and the overall outcome. This section is a final opportunity to show the value of your work.
+# Tools Used
+Microsoft Excel: Data storage, auditing, data cleaning, and pivot table modeling (Pivot Activity, Pivot Efficiency, Pivot Status).
 
-
+# Conclusion
+Over the six-week period from April 6 to May 16, 2026, the field promoter team delivered 6,498 completed tasks with solid baseline quality (76.94%) and a 75.03% completion rate. By addressing three concentrated friction points—unrealistic timing on product demos, targeted coaching for three underperforming promoters, and localized support in Ikorodu and Ajah—operations management can meaningfully reduce the 14.54% overdue rate and scale high-efficiency execution across all 15 Lagos outlets.
 
 
 
