@@ -35,7 +35,7 @@ To ensure accuracy and prepare the workbook for pivot-table analysis and reporti
 ​* Duplicate Check: Audited the full table for exact duplicate logs and confirmed 0 duplicate rows.
 ​* Standardization & Formatting: Ensured Date entries were formatted consistently as dates (YYYY-MM-DD), Quality Score (%) was stored as decimals/percentages (ranging from 40% to 100%), and Completion Time (mins) and Tasks Completed were numeric integers.
 ​* Pivot Table Modeling: Built three summary pivot sheets directly from Raw Data to structure the core analysis:
-​• Sum of Tasks Completed cross-tabulated by Outlet Name and Task Type.
+​* Sum of Tasks Completed cross-tabulated by Outlet Name and Task Type.
 ​Pivot Efficiency: Average of Completion Time (mins) by Promoter Name.
 ​* Count of Task Type records grouped by Status (Completed, Overdue, Pending).
 
